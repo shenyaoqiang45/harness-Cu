@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-11-26T08:47:14",
-  "data_cutoff": "2026-11-25",
+  "generated_at": "2026-12-02T09:02:31",
+  "data_cutoff": "2026-12-01",
   "price_quotes": [
     {
       "indicator": "lme_copper_price",
-      "date": "2026-11-25",
-      "value": 12100.0715,
+      "date": "2026-12-01",
+      "value": 12259.9061,
       "unit": "USD/ton",
       "source": "Yahoo Finance",
       "missing": false
     },
     {
       "indicator": "comex_copper_price",
-      "date": "2026-11-25",
-      "value": 5.4885,
+      "date": "2026-12-01",
+      "value": 5.561,
       "unit": "USD/lb",
       "source": "Yahoo Finance",
       "missing": false
     }
   ],
-  "total_score": -0.32666666666666666,
-  "direction": "偏空",
-  "week_outlook": "中性偏空（低置信）",
-  "month_outlook": "中性偏空（低置信）",
-  "confidence": 0.07636733628844874,
-  "data_health": 0.7792585335555995,
-  "confidence_note": "方向为低置信信号，建议按中性偏空对待，不宜作为单边交易依据（置信度 8% 低于 25% 阈值）",
+  "total_score": -0.19,
+  "direction": "中性",
+  "week_outlook": "中性",
+  "month_outlook": "中性",
+  "confidence": 0.04497863371117422,
+  "data_health": 0.7890988370381442,
+  "confidence_note": "方向为低置信信号，建议按中性偏空对待，不宜作为单边交易依据（置信度 4% 低于 25% 阈值）",
   "low_confidence": true,
   "modules": [
     {
       "key": "china_demand",
       "label": "中国需求",
-      "score": -0.2,
+      "score": 0.2,
       "signals": [
         {
           "name": "china_pmi_level",
           "score": -1.0,
-          "description": "China PMI 49.3"
+          "description": "China PMI 49.4"
         },
         {
           "name": "china_pmi_mom",
-          "score": -1.0,
-          "description": "China PMI mom -0.8"
+          "score": 1.0,
+          "description": "China PMI mom +0.1"
         },
         {
           "name": "new_orders_pmi",
@@ -69,22 +69,22 @@
         {
           "name": "global_inv_chg_20d",
           "score": -1.0,
-          "description": "Global inventory 20d change +6.11%"
+          "description": "Global inventory 20d change +3.67%"
         },
         {
           "name": "global_inv_chg_60d",
           "score": -1.0,
-          "description": "Global inventory 60d change +11.99%"
+          "description": "Global inventory 60d change +14.02%"
         },
         {
           "name": "inv_high_percentile",
           "score": -1.0,
-          "description": "Global inventory at 92% 3y percentile (high)"
+          "description": "Global inventory at 96% 3y percentile (high)"
         },
         {
           "name": "shfe_comex_spread",
           "score": 1.0,
-          "description": "SHFE-COMEX spread +1097.7 USD/ton (SHFE rich vs COMEX)"
+          "description": "SHFE-COMEX spread +1634.2 USD/ton (SHFE rich vs COMEX)"
         }
       ],
       "data_gaps": []
@@ -97,22 +97,22 @@
         {
           "name": "dxy_20d",
           "score": -1.0,
-          "description": "DXY 20d change +1.47%"
+          "description": "DXY 20d change +2.93%"
         },
         {
           "name": "dxy_60d",
           "score": -1.0,
-          "description": "DXY 60d change +4.74%"
+          "description": "DXY 60d change +5.61%"
         },
         {
           "name": "us_10y_real_rate_20d",
           "score": -1.0,
-          "description": "US 10Y real rate 20d change +4.89%"
+          "description": "US 10Y real rate 20d change +5.70%"
         },
         {
           "name": "us_10y_real_rate_60d",
           "score": -1.0,
-          "description": "US 10Y real rate 60d change +19.23%"
+          "description": "US 10Y real rate 60d change +13.93%"
         }
       ],
       "data_gaps": []
@@ -120,7 +120,7 @@
     {
       "key": "global_cycle",
       "label": "全球制造业",
-      "score": 0.3333333333333333,
+      "score": 0.5,
       "signals": [
         {
           "name": "us_ism_manufacturing_level",
@@ -135,11 +135,15 @@
         {
           "name": "global_manufacturing_pmi_level",
           "score": -1.0,
-          "description": "Global PMI 49.3"
+          "description": "Global PMI 49.4"
+        },
+        {
+          "name": "global_manufacturing_pmi_mom",
+          "score": 1.0,
+          "description": "Global PMI mom +0.1"
         }
       ],
       "data_gaps": [
-        "global_manufacturing_pmi mom skipped (source switch, not comparable)",
         "korea_exports_yoy mom skipped (source switch, not comparable)"
       ]
     },
@@ -183,27 +187,27 @@
         {
           "name": "price_vs_ma20",
           "score": -1.0,
-          "description": "Price 12100 <= MA20 (13352)"
+          "description": "Price 12260 <= MA20 (13000)"
         },
         {
           "name": "price_vs_ma60",
           "score": -1.0,
-          "description": "Price 12100 <= MA60 (14121)"
+          "description": "Price 12260 <= MA60 (13989)"
         },
         {
           "name": "price_vs_ma120",
           "score": -1.0,
-          "description": "Price 12100 <= MA120 (14107)"
+          "description": "Price 12260 <= MA120 (14069)"
         },
         {
           "name": "return_20d",
           "score": -1.0,
-          "description": "20d return -17.36%"
+          "description": "20d return -15.01%"
         },
         {
           "name": "return_60d",
           "score": -1.0,
-          "description": "60d return -15.57%"
+          "description": "60d return -18.02%"
         }
       ],
       "data_gaps": []
@@ -216,7 +220,7 @@
       {
         "name": "A_fundamental_spot",
         "label": "基本面/现货组",
-        "score": -0.1692307692307692,
+        "score": 0.015384615384615398,
         "direction": "中性",
         "modules": [
           "china_demand",
@@ -227,7 +231,7 @@
       {
         "name": "B_macro_price",
         "label": "宏观/价格组",
-        "score": -0.619047619047619,
+        "score": -0.5714285714285714,
         "direction": "看空",
         "modules": [
           "macro_liquidity",
@@ -243,18 +247,18 @@
     "[supply] TC/RC spot at 0% historical percentile (low)"
   ],
   "suppressing_factors": [
-    "[trend] Price 12100 <= MA60 (14121)",
-    "[trend] Price 12100 <= MA20 (13352)",
-    "[trend] Price 12100 <= MA120 (14107)"
+    "[trend] Price 12260 <= MA60 (13989)",
+    "[trend] Price 12260 <= MA20 (13000)",
+    "[trend] Price 12260 <= MA120 (14069)"
   ],
   "risks": [
     "多空模块严重分裂，方向判断不确定性较高",
-    "global_cycle 存在数据缺口: global_manufacturing_pmi mom skipped (source switch, not comparable), korea_exports_yoy mom skipped (source switch, not comparable)"
+    "global_cycle 存在数据缺口: korea_exports_yoy mom skipped (source switch, not comparable)"
   ],
   "invalidation_conditions": [
-    "全球库存降至三年低位且现货维持升水",
-    "中国社融/M1 连续改善且电网投资同比转正",
-    "美元与实际利率同步下行",
+    "任一核心模块分数突破 ±0.5 将触发方向调整",
+    "库存或宏观流动性出现单边趋势性变化",
+    "中国需求数据出现方向性拐点",
     "DXY 与实际利率同步走强超过 4 周"
   ],
   "anomalies": [
