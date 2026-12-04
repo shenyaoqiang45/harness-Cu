@@ -1,34 +1,34 @@
 [
   {
-    "timestamp": "2026-12-03T09:04:49.448874",
+    "timestamp": "2026-12-04T09:18:30.830615",
     "severity": "pending",
     "indicator": "lme_copper_price",
     "date": "2025-07-08",
-    "line": 993,
+    "line": 996,
     "reason": "LME copper daily change > 8%"
   },
   {
-    "timestamp": "2026-12-03T09:04:49.448893",
+    "timestamp": "2026-12-04T09:18:30.830623",
     "severity": "pending",
     "indicator": "spot_premium",
     "date": "2025-07-08",
-    "line": 1872,
+    "line": 1878,
     "reason": "SHFE-COMEX spread daily change > 50% (check FX / stale leg)"
   },
   {
-    "timestamp": "2026-12-03T09:04:49.448900",
+    "timestamp": "2026-12-04T09:18:30.830626",
     "severity": "pending",
     "indicator": "spot_premium",
     "date": "2025-07-10",
-    "line": 1874,
+    "line": 1880,
     "reason": "SHFE-COMEX spread daily change > 50% (check FX / stale leg)"
   },
   {
-    "timestamp": "2026-12-03T09:04:49.448906",
+    "timestamp": "2026-12-04T09:18:30.830628",
     "severity": "pending",
     "indicator": "spot_premium",
     "date": "2025-07-31",
-    "line": 1889,
+    "line": 1895,
     "reason": "SHFE-COMEX spread daily change > 50% (check FX / stale leg)"
   }
 ]
