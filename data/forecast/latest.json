@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T09:18:30",
-  "data_cutoff": "2026-12-03",
+  "generated_at": "2026-12-09T08:47:56",
+  "data_cutoff": "2026-12-08",
   "price_quotes": [
     {
       "indicator": "lme_copper_price",
-      "date": "2026-12-03",
-      "value": 12560.8379,
+      "date": "2026-12-08",
+      "value": 12279.7484,
       "unit": "USD/ton",
       "source": "Yahoo Finance",
       "missing": false
     },
     {
       "indicator": "comex_copper_price",
-      "date": "2026-12-03",
-      "value": 5.6975,
+      "date": "2026-12-08",
+      "value": 5.57,
       "unit": "USD/lb",
       "source": "Yahoo Finance",
       "missing": false
@@ -23,8 +23,8 @@
   "direction": "中性",
   "week_outlook": "中性",
   "month_outlook": "中性",
-  "confidence": 0.04495872188169335,
-  "data_health": 0.7887495066963747,
+  "confidence": 0.04495834265061684,
+  "data_health": 0.7887428535195936,
   "confidence_note": "方向为低置信信号，建议按中性偏空对待，不宜作为单边交易依据（置信度 4% 低于 25% 阈值）",
   "low_confidence": true,
   "modules": [
@@ -69,22 +69,22 @@
         {
           "name": "global_inv_chg_20d",
           "score": -1.0,
-          "description": "Global inventory 20d change +3.18%"
+          "description": "Global inventory 20d change +4.55%"
         },
         {
           "name": "global_inv_chg_60d",
           "score": -1.0,
-          "description": "Global inventory 60d change +13.97%"
+          "description": "Global inventory 60d change +12.44%"
         },
         {
           "name": "inv_high_percentile",
           "score": -1.0,
-          "description": "Global inventory at 95% 3y percentile (high)"
+          "description": "Global inventory at 99% 3y percentile (high)"
         },
         {
           "name": "shfe_comex_spread",
           "score": 1.0,
-          "description": "SHFE-COMEX spread +1675.5 USD/ton (SHFE rich vs COMEX)"
+          "description": "SHFE-COMEX spread +1854.5 USD/ton (SHFE rich vs COMEX)"
         }
       ],
       "data_gaps": []
@@ -97,22 +97,22 @@
         {
           "name": "dxy_20d",
           "score": -1.0,
-          "description": "DXY 20d change +3.60%"
+          "description": "DXY 20d change +3.05%"
         },
         {
           "name": "dxy_60d",
           "score": -1.0,
-          "description": "DXY 60d change +6.47%"
+          "description": "DXY 60d change +5.32%"
         },
         {
           "name": "us_10y_real_rate_20d",
           "score": -1.0,
-          "description": "US 10Y real rate 20d change +11.07%"
+          "description": "US 10Y real rate 20d change +11.15%"
         },
         {
           "name": "us_10y_real_rate_60d",
           "score": -1.0,
-          "description": "US 10Y real rate 60d change +20.25%"
+          "description": "US 10Y real rate 60d change +17.48%"
         }
       ],
       "data_gaps": []
@@ -187,27 +187,27 @@
         {
           "name": "price_vs_ma20",
           "score": -1.0,
-          "description": "Price 12561 <= MA20 (12828)"
+          "description": "Price 12280 <= MA20 (12580)"
         },
         {
           "name": "price_vs_ma60",
           "score": -1.0,
-          "description": "Price 12561 <= MA60 (13904)"
+          "description": "Price 12280 <= MA60 (13804)"
         },
         {
           "name": "price_vs_ma120",
           "score": -1.0,
-          "description": "Price 12561 <= MA120 (14051)"
+          "description": "Price 12280 <= MA120 (14017)"
         },
         {
           "name": "return_20d",
           "score": -1.0,
-          "description": "20d return -11.02%"
+          "description": "20d return -11.99%"
         },
         {
           "name": "return_60d",
           "score": -1.0,
-          "description": "60d return -16.26%"
+          "description": "60d return -12.01%"
         }
       ],
       "data_gaps": []
@@ -247,9 +247,9 @@
     "[supply] TC/RC spot at 0% historical percentile (low)"
   ],
   "suppressing_factors": [
-    "[trend] Price 12561 <= MA60 (13904)",
-    "[trend] Price 12561 <= MA20 (12828)",
-    "[trend] Price 12561 <= MA120 (14051)"
+    "[trend] Price 12280 <= MA60 (13804)",
+    "[trend] Price 12280 <= MA20 (12580)",
+    "[trend] Price 12280 <= MA120 (14017)"
   ],
   "risks": [
     "多空模块严重分裂，方向判断不确定性较高",
