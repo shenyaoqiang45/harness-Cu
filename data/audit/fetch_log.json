@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-10T08:55:53.939446",
-  "record_count": 2357,
+  "timestamp": "2026-12-11T08:55:18.647345",
+  "record_count": 2360,
   "warnings": [
     "fred:us_10y_real_rate: loaded via public CSV (set FRED_API_KEY for API)",
     "fred:korea_exports_yoy: loaded via public CSV (set FRED_API_KEY for API)",
     "cme:comex_inventory: skipped (using metal_inventory_monitor.csv)",
-    "lme_inventory: matches the monitor, appended after 2026-12-08",
-    "shfe_inventory: matches the monitor, appended after 2026-12-08",
-    "comex_inventory: matches the monitor, appended after 2026-12-08"
+    "lme_inventory: matches the monitor, appended after 2026-12-09",
+    "shfe_inventory: matches the monitor, appended after 2026-12-09",
+    "comex_inventory: matches the monitor, appended after 2026-12-09"
   ],
   "errors": [
     "akshare:china_new_orders_pmi: index_pmi_man_cx 已在 1.20.48 更名为 macro_china_pmi_manufacturing_cx，请改用 ak.macro_china_pmi_manufacturing_cx；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_pmi_manufacturing_cx\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
