@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T08:43:39",
+  "timestamp": "2026-12-18T08:43:19",
   "status": "partial",
   "publish": true,
   "notify": false,
@@ -18,7 +18,7 @@
       "m1"
     ],
     "not_published": [
-      "social_financing:age=19:lag=45"
+      "social_financing:age=20:lag=45"
     ],
     "anomaly": [
       "anomaly_dropped:korea_exports_yoy:2026-03-01",
@@ -32,8 +32,8 @@
       "duplicates_dropped=14"
     ]
   },
-  "as_of": "2026-12-17",
-  "record_count": 3071,
+  "as_of": "2026-12-18",
+  "record_count": 3080,
   "fetch_errors": [
     "akshare:china_new_orders_pmi: index_pmi_man_cx 已在 1.20.48 更名为 macro_china_pmi_manufacturing_cx，请改用 ak.macro_china_pmi_manufacturing_cx；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_pmi_manufacturing_cx\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "akshare:m1: macro_china_money_supply 已在 1.20.42 更名为 macro_china_money_supply_em，请改用 ak.macro_china_money_supply_em；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_money_supply_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
@@ -43,9 +43,9 @@
     "fred:us_10y_real_rate: loaded via public CSV (set FRED_API_KEY for API)",
     "fred:korea_exports_yoy: loaded via public CSV (set FRED_API_KEY for API)",
     "cme:comex_inventory: skipped (using metal_inventory_monitor.csv)",
-    "lme_inventory: matches the monitor, appended after 2026-12-15",
-    "shfe_inventory: matches the monitor, appended after 2026-12-15",
-    "comex_inventory: matches the monitor, appended after 2026-12-15"
+    "lme_inventory: matches the monitor, appended after 2026-12-16",
+    "shfe_inventory: matches the monitor, appended after 2026-12-16",
+    "comex_inventory: matches the monitor, appended after 2026-12-16"
   ],
-  "report": "/home/runner/work/harness-Cu/harness-Cu/reports/runs/live_2026-12-17_084339.md"
+  "report": "/home/runner/work/harness-Cu/harness-Cu/reports/runs/live_2026-12-18_084319.md"
 }
